@@ -1,0 +1,5 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:40:39	1339/1339	---MCZ	404	error ('Not%20Found')	text/html	etag:1613938517-ssl-df	https://puginarug.com/robots.txt		(from )
+15:40:39	7556/7556	---M-Z	200	added ('OK')	text/html	etag:%22b3ea5f6fbf8dd0e1262d07d03d65cac2-ssl-df%22	https://puginarug.com/	C:/Meus%20Sites/Pug%20in%20a%20Rug/puginarug.com/index.html	(from )
+15:40:40	2857/2857	---M-Z	200	added ('OK')	text/javascript	etag:36b76d997c4780f58e388b559b80219b9831b41b-df	https://d33wubrfki0l68.cloudfront.net/js/0df80da62367fbd925570f0f802fa2a24a7e9d1a/index.js	C:/Meus%20Sites/Pug%20in%20a%20Rug/d33wubrfki0l68.cloudfront.net/js/0df80da62367fbd925570f0f802fa2a24a7e9d1a/index.js	(from https://puginarug.com/)
+15:40:40	1041915/1041915	---M--	200	added ('OK')	image/png	etag:%22e7096b2ae9dcf741416758d4f2f8e552-ssl%22	https://puginarug.com/assets/share.png	C:/Meus%20Sites/Pug%20in%20a%20Rug/puginarug.com/assets/share.png	(from https://puginarug.com/)

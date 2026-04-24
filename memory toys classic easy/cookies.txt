@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.intergient.com	TRUE	/	FALSE	1999999999	__cf_bm	GJXMvH_L7FKow5KoRLpQXCBSoGrUYnHgwgKpRnlKnEY-1756665698-1.0.1.1-PIv5spe9t2dcBhJsdUkGSzL5LFsFvfCQb3ZTfR6bDQsx0UWIVp3uQeyUNlindKPlXdGHa3zWVhmI0IZrrVwCrgtmpQshEAHIW6pbrVR8m0o
+

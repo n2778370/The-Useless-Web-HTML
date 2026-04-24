@@ -1,0 +1,198 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+		"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<!-- Mirrored from lacquerlacquer.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 19:54:20 GMT -->
+<head>
+	<title>lacquerlacquer.com</title>
+
+	<meta name="description" content="These nails need to get lacquered on lacquerlacquer.com"/>
+
+	<meta property="og:type" content="website"/>
+	<meta property="og:title" content="lacquerlacquer.com"/>
+	<meta property="og:description" content="These nails need to get lacquered on lacquerlacquer.com"/>
+	<meta property="og:image" content="../www.lacquerlacquer.com/images/fb_thumb.jpg"/>
+	<meta property="og:url" content="index.html"/>
+
+	<meta name="viewport" content="width=device-width, maximum-scale=0.7, initial-scale=0.7, user-scalable=no">
+
+	<link rel="stylesheet" type="text/css" href="css/style.css" media="all">
+
+	<style type="text/css">
+		#paint, #left, #patterns {
+			margin-left: -215px;
+		}
+
+        #left {
+            margin-left: -218px;
+            margin-bottom: 1px;
+        }
+	</style>
+
+	<script type="text/javascript" src="js/jquery.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+	<script type="text/javascript">
+
+		var loadQueue = [
+			'images/red.jpg',
+			'images/cracked.jpg',
+			'images/gradients.jpg',
+			'images/polkablack.jpg',
+			'images/bloody.jpg',
+			'images/polkawhite.jpg',
+			'images/striped.jpg',
+			'images/shiny.jpg',
+			'images/smiley.jpg',
+			'images/wyber.jpg',
+			'images/stars.jpg'
+		]
+
+		var defaultText = "These nails need to get lacquered on lacquerlacquer.com";
+		var textArray = [
+			'These nails got a red lacquer on lacquerlacquer.com',
+			'These nails got a cracked lacquer on lacquerlacquer.com',
+			'These nails got gradient lacquer on lacquerlacquer.com',
+			'These nails got a polkadot lacquer on lacquerlacquer.com',
+			'These nails got a bloody lacquer on lacquerlacquer.com',
+			'These nails got a polkadot lacquer on lacquerlacquer.com',
+			'These nails got a striped lacquer on lacquerlacquer.com',
+			'These nails got a shiny lacquer on lacquerlacquer.com',
+			'These nails got a smiley lacquer on lacquerlacquer.com',
+			'These nails got a wyber lacquer on lacquerlacquer.com',
+			'These nails got a star lacquer on lacquerlacquer.com'
+		]
+
+		var loadQueueIndex = 0;
+		var currentIndex = -1;
+		var imageIndex = 1 + Math.floor((loadQueue.length - 1) * Math.random());
+
+		var pattersn = [];
+
+		$(document).ready(function () {
+			window.scale = 0.7;
+			loadNext();
+		});
+
+		function loadNext() {
+			var image = new Image();
+			$(image).load(onImageLoaded);
+			image.src = loadQueue[loadQueueIndex];
+		}
+
+		function onImageLoaded(e) {
+			loadQueueIndex++;
+			if (loadQueueIndex < loadQueue.length) {
+				loadNext();
+			} else {
+				loaded();
+			}
+		}
+
+		function loaded() {
+
+			startInAnimation()
+		}
+
+		function startInAnimation() {
+			window.main = new Main();
+			$('#left, #paint').css('display', 'block');
+			$('#left, #paint').css('bottom', '-1200px');
+			$('#twitter').stop(true, true).animate({bottom:'0px'})
+			$('#facebook').stop(true, true).animate({bottom:'0px'})
+			$('#banana').stop(true, true).animate({bottom:'0px'})
+			$('#left, #paint').animate({bottom:'-100px'}, onInAnimationDone);
+		}
+
+		function onInAnimationDone() {
+			$('#patterns').css('display', 'block');
+			setInterval($.proxy(window.main.animate, main), 1000 / 40);
+
+			setTimeout(function () {
+				window.main.shareButtonsActive = true;
+			}, 3000)
+		}
+
+		function shareFacebook() {
+			var base = document.location + "";
+			if(base.charAt(base.length-1) == "index.html") {
+				base = base.substr(0, base.length-1);
+			}
+
+			var message = "";
+
+			if(currentIndex < 0) {
+				 message = defaultText;
+			} else {
+				message = textArray[currentIndex];
+			}
+
+			var url= "http://www.facebook.com/sharer.php?" +
+			    "s=100" +
+			    "&p[url]=" + encodeURIComponent(base)  +
+			    "&p[images][0]=" + encodeURIComponent(base + "/images/fb_thumb.jpg")  +
+			    "&p[title]=" + encodeURIComponent(document.title) +
+			    "&p[summary]=" + encodeURIComponent(message);
+			window.open( url, "myWindow", "status = 1, width = 440, height = 280, resizable = 0, scrollbars = 0" );
+		}
+
+		function shareTwitter() {
+			var base = document.location + "";
+
+			var message = "";
+
+			if(currentIndex < 0) {
+				message = defaultText;
+			} else {
+				message = textArray[currentIndex];
+			}
+
+			var url= "http://twitter.com/share?url=" + base + "&text=" + encodeURIComponent(message);
+			window.open( url, "myWindow", "status = 1, width = 440, height = 310, resizable = 0, scrollbars = 0" );
+		}
+
+	</script>
+
+    <script type="text/javascript">
+
+      var _gaq = _gaq || [];
+      _gaq.push(['_setAccount', 'UA-34752560-1']);
+      _gaq.push(['_trackPageview']);
+
+      (function() {
+        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+      })();
+
+    </script>
+</head>
+<body>
+
+<img id="nutral" src="images/nutral.jpg" alt="" width="392"
+	 height="259">
+<img id="hitareaimage" src="images/hitarea.jpg" alt="" width="392"
+	 height="259">
+<img id="brushimage" src="images/brush2.jpg" alt="" width="25"
+	 height="25">
+<canvas id="hitarea" width="392" height="259"></canvas>
+<canvas id="brush" width="25" height="25"></canvas>
+
+
+<div id="patterns"
+	 style="display: none; width:430px; height:727px">
+	<img src="images/red.jpg" data-index="0" alt="" width="392" height="259"
+		 style="left:13px;top:49px;">
+</div>
+<canvas id="paint" width="429.8" height="726.6"></canvas>
+<img id="left" src="images/left.png" width="430" height="727"/>
+<img id="right" src="images/right.png" width="1120" height="617"/>
+
+<a href="http://mrboonstra.com/" target="_blank"><img id="banana" src="images/bn_nail.png" alt="" width="44" height="67"></a>
+<a href="javascript:shareTwitter()" target="_self"><img id="twitter" src="images/tw_nail.png" alt="" width="44" height="67"></a>
+<a href="javascript:shareFacebook()" target="_self"><img id="facebook" src="images/fb_nail.png" alt="" width="44" height="67"></a>
+
+</body>
+
+<!-- Mirrored from lacquerlacquer.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 19:54:29 GMT -->
+</html>

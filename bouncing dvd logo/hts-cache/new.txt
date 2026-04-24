@@ -1,0 +1,7 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:35:58	790/790	---M-Z	200	added ('OK')	text/html	date:Sun,%2031%20Aug%202025%2018:36:00%20GMT	https://www.bouncingdvdlogo.com/robots.txt		(from )
+15:35:59	1669/1669	---M-Z	200	added ('OK')	text/html	date:Sun,%2031%20Aug%202025%2018:36:00%20GMT	https://www.bouncingdvdlogo.com/	C:/Meus%20Sites/Bouncing%20DVD%20Logo/www.bouncingdvdlogo.com/index.html	(from )
+15:35:59	1153/1153	---M--	200	added ('OK')	image/png	date:Sun,%2031%20Aug%202025%2018:36:01%20GMT	https://www.bouncingdvdlogo.com/favicon.png	C:/Meus%20Sites/Bouncing%20DVD%20Logo/www.bouncingdvdlogo.com/favicon.png	(from https://www.bouncingdvdlogo.com/)
+15:36:00	1224/1224	---M-Z	200	added ('OK')	text/css	date:Sun,%2031%20Aug%202025%2018:36:02%20GMT	https://www.bouncingdvdlogo.com/main.min.css	C:/Meus%20Sites/Bouncing%20DVD%20Logo/www.bouncingdvdlogo.com/main.min.css	(from https://www.bouncingdvdlogo.com/)
+15:36:00	35773/35773	---M-Z	200	added ('OK')	application/javascript	date:Sun,%2031%20Aug%202025%2018:36:02%20GMT	https://www.bouncingdvdlogo.com/main.min.js	C:/Meus%20Sites/Bouncing%20DVD%20Logo/www.bouncingdvdlogo.com/main.min.js	(from https://www.bouncingdvdlogo.com/)
+15:36:01	1/1	---M--	200	added ('OK')	application/javascript	date:Sun,%2031%20Aug%202025%2018:36:03%20GMT	https://www.bouncingdvdlogo.com/interface.js	C:/Meus%20Sites/Bouncing%20DVD%20Logo/www.bouncingdvdlogo.com/interface.js	(from https://www.bouncingdvdlogo.com/)

@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:45:44	1339/1339	---MCZ	404	error ('Not%20Found')	text/html	etag:1652924209-ssl-df	https://binarypiano.com/robots.txt		(from )
+15:45:44	8400/8400	---MCZ	200	added ('OK')	text/html	etag:%221a43756e2eedaed1f2118bd7615e3319-ssl-df%22	https://binarypiano.com/	C:/Meus%20Sites/Binary%20Piano/binarypiano.com/index.html	(from )
+15:45:45	3127/3127	---M-Z	200	added ('OK')	text/css	etag:%22396c13b34842681b237e478524ba894c-ssl-df%22	https://binarypiano.com/css/styles.css	C:/Meus%20Sites/Binary%20Piano/binarypiano.com/css/styles.css	(from https://binarypiano.com/)
+15:45:45	291113/291113	---MCZ	200	added ('OK')	text/javascript	date:Fri,%2002%20May%202025%2011:42:19%20GMT	https://unpkg.com/tone@13.8.25/build/Tone.js	C:/Meus%20Sites/Binary%20Piano/unpkg.com/tone@13.8.25/build/Tone.js	(from https://binarypiano.com/)
+15:45:45	4218/4218	---M-Z	200	added ('OK')	application/javascript	etag:%2256791ae9c19bc1abd836c5ea42629096-ssl-df%22	https://binarypiano.com/js/binary-music-player.js	C:/Meus%20Sites/Binary%20Piano/binarypiano.com/js/binary-music-player.js	(from https://binarypiano.com/)

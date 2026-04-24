@@ -1,0 +1,5 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:48:13	379/379	---M-Z	200	added ('OK')	text/html	date:Sun,%2031%20Aug%202025%2019:48:16%20GMT	http://ihasabucket.com/	C:/Meus%20Sites/Bucket/ihasabucket.com/index.html	(from )
+16:48:13	315/315	---M--	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2019:48:16%20GMT	http://ihasabucket.com/robots.txt		(from )
+16:48:14	908/908	---M--	200	added ('OK')	text/css	etag:%2238c-428d5ad363a80%22	http://ihasabucket.com/style.css	C:/Meus%20Sites/Bucket/ihasabucket.com/style.css	(from http://ihasabucket.com/)
+16:48:19	131625/131625	---M--	200	added ('OK')	image/jpeg	etag:%2220229-428d5917ee440%22	http://ihasabucket.com/images/walrus_bucket.jpg	C:/Meus%20Sites/Bucket/ihasabucket.com/images/walrus_bucket.jpg	(from http://ihasabucket.com/)

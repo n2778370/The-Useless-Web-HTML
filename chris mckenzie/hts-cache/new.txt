@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:45:50	244/244	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2031%20Aug%202025%2019:45:52%20GMT	http://chrismckenzie.com/robots.txt		(from )
+16:45:50	234/234	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2031%20Aug%202025%2019:45:53%20GMT	http://chrismckenzie.com/	C:/Meus%20Sites/Chris%20McKenzie/chrismckenzie.com/index.html	(from )

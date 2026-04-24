@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:27:54	1339/1339	---MCZ	404	error ('Not%20Found')	text/html	etag:1711248060-ssl-df	https://card.toys/robots.txt		(from )
+15:27:54	1515/1515	---M-Z	200	added ('OK')	text/html	etag:%22d46319e5539d0bcf346a6234d181eaa7-ssl-df%22	https://card.toys/	C:/Meus%20Sites/Card%20Toys/card.toys/index.html	(from )
+15:27:55	2099/2099	---M-Z	200	added ('OK')	text/css	etag:%2226b6dfea3c04cf29c303ebb73fca51ac-ssl-df%22	https://card.toys/sol/solitaire.min.css	C:/Meus%20Sites/Card%20Toys/card.toys/sol/solitaire.min.css	(from https://card.toys/)
+15:27:55	9217/9217	---MCZ	200	added ('OK')	application/javascript	etag:%229e57b5e23df1feb6130936ee8e056f28-ssl-df%22	https://card.toys/sol/index.min.js	C:/Meus%20Sites/Card%20Toys/card.toys/sol/index.min.js	(from https://card.toys/)
+15:27:55	32770/32770	---M--	200	added ('OK')	image/png	etag:%22b93a107ffab484d91e206160cf06168c-ssl%22	https://card.toys/img/spritesheet.png	C:/Meus%20Sites/Card%20Toys/card.toys/img/spritesheet.png	(from https://card.toys/sol/solitaire.min.css)

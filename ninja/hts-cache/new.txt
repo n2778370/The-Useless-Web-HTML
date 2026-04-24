@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:51:20	114/114	---MCZ	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2019:51:22%20GMT	https://imaninja.com/robots.txt		(from )
+16:51:20	170/170	---MCZ	200	added ('OK')	text/html	etag:W/%224f2614f8-aa%22	https://imaninja.com/	C:/Meus%20Sites/ninja/imaninja.com/index.html	(from )

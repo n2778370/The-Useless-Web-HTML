@@ -1,0 +1,48 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 31 Aug 2025 15:43:44 at https://weirdorconfusing.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://weirdorconfusing.com/ -O1 "C:\Meus Sites\Weird or Confusing" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:44:02	Warning: 	file not stored in cache due to bogus state (incomplete type with OK (200), size 0): https://weirdorconfusing.com/js/index.js
+15:44:02	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/safari-tab-icon.svg (from https://weirdorconfusing.com/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/chicken-nugget-keychain/safari-tab-icon.svg (from https://weirdorconfusing.com/chicken-nugget-keychain/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/tortilla-blanket/safari-tab-icon.svg (from https://weirdorconfusing.com/tortilla-blanket/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/farting-animal-coloring-book/safari-tab-icon.svg (from https://weirdorconfusing.com/farting-animal-coloring-book/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/instant-underpants/safari-tab-icon.svg (from https://weirdorconfusing.com/instant-underpants/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/lie-down-glasses/safari-tab-icon.svg (from https://weirdorconfusing.com/lie-down-glasses/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/nicolas-cage-sequin-pillow/safari-tab-icon.svg (from https://weirdorconfusing.com/nicolas-cage-sequin-pillow/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/realistic-stomach-fanny-pack/safari-tab-icon.svg (from https://weirdorconfusing.com/realistic-stomach-fanny-pack/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/bacon-bandages/safari-tab-icon.svg (from https://weirdorconfusing.com/bacon-bandages/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/chia-bob-ross/safari-tab-icon.svg (from https://weirdorconfusing.com/chia-bob-ross/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/dehydrated-water/safari-tab-icon.svg (from https://weirdorconfusing.com/dehydrated-water/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/grow-a-boyfriend/safari-tab-icon.svg (from https://weirdorconfusing.com/grow-a-boyfriend/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/handerpants/safari-tab-icon.svg (from https://weirdorconfusing.com/handerpants/)
+15:44:21	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/2/safari-tab-icon.svg (from https://weirdorconfusing.com/2/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/terms/safari-tab-icon.svg (from https://weirdorconfusing.com/terms/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/privacy/safari-tab-icon.svg (from https://weirdorconfusing.com/privacy/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/inflatable-unicorn-horn-for-cats/safari-tab-icon.svg (from https://weirdorconfusing.com/inflatable-unicorn-horn-for-cats/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/kama-pootra/safari-tab-icon.svg (from https://weirdorconfusing.com/kama-pootra/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/lick-your-cat-groomer/safari-tab-icon.svg (from https://weirdorconfusing.com/lick-your-cat-groomer/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/mullet-on-the-go/safari-tab-icon.svg (from https://weirdorconfusing.com/mullet-on-the-go/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/pooping-pooches-calendar/safari-tab-icon.svg (from https://weirdorconfusing.com/pooping-pooches-calendar/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/toad-handbag/safari-tab-icon.svg (from https://weirdorconfusing.com/toad-handbag/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/yodeling-pickle/safari-tab-icon.svg (from https://weirdorconfusing.com/yodeling-pickle/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/creepy-clown-art/safari-tab-icon.svg (from https://weirdorconfusing.com/creepy-clown-art/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/dancing-with-cats/safari-tab-icon.svg (from https://weirdorconfusing.com/dancing-with-cats/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/dooty-head/safari-tab-icon.svg (from https://weirdorconfusing.com/dooty-head/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/gift-of-nothing/safari-tab-icon.svg (from https://weirdorconfusing.com/gift-of-nothing/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/learning-to-play-with-a-lions-testicles/safari-tab-icon.svg (from https://weirdorconfusing.com/learning-to-play-with-a-lions-testicles/)
+15:44:34	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/3/safari-tab-icon.svg (from https://weirdorconfusing.com/3/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/never-ending-happy-birthday-card/safari-tab-icon.svg (from https://weirdorconfusing.com/never-ending-happy-birthday-card/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/nose-aerobics/safari-tab-icon.svg (from https://weirdorconfusing.com/nose-aerobics/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/subtle-butts/safari-tab-icon.svg (from https://weirdorconfusing.com/subtle-butts/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/the-roto-wipe/safari-tab-icon.svg (from https://weirdorconfusing.com/the-roto-wipe/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/cat-sitter-vhs/safari-tab-icon.svg (from https://weirdorconfusing.com/cat-sitter-vhs/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/crafting-with-cat-hair/safari-tab-icon.svg (from https://weirdorconfusing.com/crafting-with-cat-hair/)
+15:44:37	Error: 	"Not Found" (404) at link https://weirdorconfusing.com/unicorn-meat/safari-tab-icon.svg (from https://weirdorconfusing.com/unicorn-meat/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 53 seconds : 175 links scanned, 138 files written (6773302 bytes overall) [6486157 bytes received at 122380 bytes/sec], 637610 bytes transferred using HTTP compression in 78 files, ratio 30%
+(36 errors, 1 warnings, 0 messages)

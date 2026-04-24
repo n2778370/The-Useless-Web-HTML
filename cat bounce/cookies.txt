@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.vimeo.com	TRUE	/	FALSE	1999999999	__cf_bm	gCa90mO1UsuOe7k9osT4leZ.UwmucSEhV4jh7ZDBNls-1756669592-1.0.1.1-qNhNfWRU1NcJhEsCmwDekFku7d59V0cASBRZX.bMD.LV3mVLPFdRyeqYzo6SiGid
+.vimeo.com	TRUE	/	FALSE	1999999999	_cfuvid	cREHof_JWqMM6Cbe_FSo5BBYtW0Sukhs8IzUmhcl19k-1756669592813-0.0.1.1-604800000
+player.vimeo.com	TRUE	/	FALSE	1999999999	SameSite	None
+

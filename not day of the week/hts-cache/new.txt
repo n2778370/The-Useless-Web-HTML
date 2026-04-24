@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:26:36	5254/5254	---M-Z	404	error ('Not%20Found')	text/html	etag:W/%2264d39a40-24a3%22	https://notdayoftheweek.com/robots.txt		(from )
+15:26:36	745/745	---M-Z	200	added ('OK')	text/html	etag:W/%225d2ccee2-2e9%22	https://notdayoftheweek.com/	C:/Meus%20Sites/Not%20Day%20Of%20The%20Week/notdayoftheweek.com/index.html	(from )
+15:26:37	2289/2289	---M--	200	added ('OK')	image/png	etag:%225d2ccee2-8f1%22	https://notdayoftheweek.com/icon.png	C:/Meus%20Sites/Not%20Day%20Of%20The%20Week/notdayoftheweek.com/icon.png	(from https://notdayoftheweek.com/)
+15:26:37	799/799	---M-Z	200	added ('OK')	text/html	etag:W/%225d2ccee2-31f%22	https://notdayoftheweek.com/fancy.html	C:/Meus%20Sites/Not%20Day%20Of%20The%20Week/notdayoftheweek.com/fancy.html	(from https://notdayoftheweek.com/)
+15:26:37	745/745	---M-Z	200	added ('OK')	text/html	etag:W/%225d2ccee2-2e9%22	https://notdayoftheweek.com/index.html	C:/Meus%20Sites/Not%20Day%20Of%20The%20Week/notdayoftheweek.com/index-2.html	(from https://notdayoftheweek.com/fancy.html)

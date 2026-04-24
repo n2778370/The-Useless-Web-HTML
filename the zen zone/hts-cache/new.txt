@@ -1,0 +1,7 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:55:12	853/853	---M--	200	added ('OK')	text/html	etag:%2293e48f76b026491906dc7f5944d93d33-ssl%22	https://thezen.zone/robots.txt		(from )
+16:55:12	853/853	---M--	200	added ('OK')	text/html	etag:%2293e48f76b026491906dc7f5944d93d33-ssl%22	https://thezen.zone/	C:/Meus%20Sites/The%20Zen%20Zone/thezen.zone/index.html	(from )
+16:55:12	309/309	---M--	200	added ('OK')	application/json	etag:%22a23916d7732d354b6e7df800941a1129-ssl%22	https://thezen.zone/manifest.json	C:/Meus%20Sites/The%20Zen%20Zone/thezen.zone/manifest.json	(from https://thezen.zone/)
+16:55:12	4286/4286	---M--	200	added ('OK')	image/vnd.microsoft.icon	etag:%227d78466555367a1c0c1182d95e785729-ssl%22	https://thezen.zone/favicon.ico	C:/Meus%20Sites/The%20Zen%20Zone/thezen.zone/favicon.ico	(from https://thezen.zone/)
+16:55:13	4346/4346	---MCZ	200	added ('OK')	text/css	etag:%229d78428089d2b87521432ee9b0306a26-ssl-df%22	https://thezen.zone/static/css/main.44667c7c.css	C:/Meus%20Sites/The%20Zen%20Zone/thezen.zone/static/css/main.44667c7c.css	(from https://thezen.zone/)
+16:55:14	200716/200716	---MCZ	200	added ('OK')	application/javascript	etag:%2202d9bcad8d0c614e19e602a1ee2acbad-ssl-df%22	https://thezen.zone/static/js/main.77090af8.js	C:/Meus%20Sites/The%20Zen%20Zone/thezen.zone/static/js/main.77090af8.js	(from https://thezen.zone/)

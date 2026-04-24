@@ -1,0 +1,8 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:25:56	225/225	---M--	200	added ('OK')	text/plain	date:Tue,%2021%20Apr%202020%2021:42:16%20GMT	https://existentialcrisis.com/robots.txt		(from )
+15:25:56	1198/1198	---M-Z	200	added ('OK')	text/html	date:Thu,%2023%20Apr%202020%2022:00:46%20GMT	https://existentialcrisis.com/	C:/Meus%20Sites/Existencial%20Crisis/existentialcrisis.com/index.html	(from )
+15:25:56	4543/4543	---M--	200	added ('OK')	image/gif	date:Wed,%2022%20Apr%202020%2010:00:53%20GMT	https://existentialcrisis.com/favicon.gif	C:/Meus%20Sites/Existencial%20Crisis/existentialcrisis.com/favicon.gif	(from https://existentialcrisis.com/)
+15:25:56	15406/15406	---M--	200	added ('OK')	image/x-icon	date:Tue,%2021%20Apr%202020%2021:29:29%20GMT	https://existentialcrisis.com/favicon.ico	C:/Meus%20Sites/Existencial%20Crisis/existentialcrisis.com/favicon.ico	(from https://existentialcrisis.com/)
+15:25:56	2664/2664	---M--	200	added ('OK')	image/png	date:Tue,%2021%20Apr%202020%2021:29:29%20GMT	https://existentialcrisis.com/favicon.png	C:/Meus%20Sites/Existencial%20Crisis/existentialcrisis.com/favicon.png	(from https://existentialcrisis.com/)
+15:25:57	266/266	---M-Z	200	added ('OK')	text/html	date:Fri,%2010%20Apr%202020%2018:04:00%20GMT	https://existentialcrisis.com/being.html	C:/Meus%20Sites/Existencial%20Crisis/existentialcrisis.com/being.html	(from https://existentialcrisis.com/)
+15:25:57	417/417	---M-Z	200	added ('OK')	text/html	date:Thu,%2023%20Apr%202020%2017:43:46%20GMT	https://existentialcrisis.com/nothingness.html	C:/Meus%20Sites/Existencial%20Crisis/existentialcrisis.com/nothingness.html	(from https://existentialcrisis.com/)

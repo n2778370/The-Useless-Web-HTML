@@ -1,0 +1,7 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:57:41	5254/5254	---M-Z	404	error ('Not%20Found')	text/html	etag:W/%2264d39a40-24a3%22	https://drawing.garden/robots.txt		(from )
+15:57:41	3432/3432	---M-Z	200	added ('OK')	text/html	etag:W/%2260737e82-d68%22	https://drawing.garden/	C:/Meus%20Sites/Drawing%20Garden/drawing.garden/index.html	(from )
+15:57:41	148626/148626	---M-Z	200	added ('OK')	application/javascript	etag:W/%2260737e82-24492%22	https://drawing.garden/p5.sound.min.js	C:/Meus%20Sites/Drawing%20Garden/drawing.garden/p5.sound.min.js	(from https://drawing.garden/)
+15:57:41	4307116/4307116	---M-Z	200	added ('OK')	application/javascript	etag:W/%2260737e82-41b8ac%22	https://drawing.garden/p5.js	C:/Meus%20Sites/Drawing%20Garden/drawing.garden/p5.js	(from https://drawing.garden/)
+15:57:41	886/886	---M-Z	200	added ('OK')	text/css	etag:W/%2260737e82-376%22	https://drawing.garden/style.css	C:/Meus%20Sites/Drawing%20Garden/drawing.garden/style.css	(from https://drawing.garden/)
+15:57:42	2841/2841	---M-Z	200	added ('OK')	application/javascript	etag:W/%2260737e82-b19%22	https://drawing.garden/sketch.js	C:/Meus%20Sites/Drawing%20Garden/drawing.garden/sketch.js	(from https://drawing.garden/)

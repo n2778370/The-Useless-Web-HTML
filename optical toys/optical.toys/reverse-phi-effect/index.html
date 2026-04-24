@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  
+<!-- Mirrored from optical.toys/reverse-phi-effect/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:48:08 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>Reverse Phi Rainbows - Optical Illusion & Explaination</title>
+    <meta
+      name="description"
+      content="Something is amiss, are they moving or not? How can this be. - An Optical Illusion and Explaination"
+    />
+    <meta
+      property="article:published_time"
+      content="2023-06-19"
+    />
+    <meta
+      property="article:modified_time"
+      content="2023-06-19"
+    />
+
+    <script>
+      window.ramp = window.ramp || {}
+      window.ramp.que = window.ramp.que || []
+      window.ramp.forcePath = '160x600'
+    </script>
+    <script
+      async
+      src="../../cdn.intergient.com/1024872/74203/ramp_config.js"
+    ></script>
+    <script>
+      window._pwGA4PageviewId = ''.concat(Date.now())
+      window.dataLayer = window.dataLayer || []
+      window.gtag =
+        window.gtag ||
+        function () {
+          dataLayer.push(arguments)
+        }
+      gtag('js', new Date())
+      gtag('config', 'G-618N1DQMG4', { send_page_view: false })
+      gtag('event', 'ramp_js', {
+        send_to: 'G-618N1DQMG4',
+        pageview_id: window._pwGA4PageviewId,
+      })
+    </script>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=VT323&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="illusion">
+    <div class="wrapper">
+      <div class="optical-toy themeA">
+        <div class="menu">
+          <div class="mainMenu">
+            <h2><a href="../index.html">Optical Toys</a></h2>
+            <h3>Reverse Phi Rainbows</h3>
+          </div>
+
+          
+          <div class="submenu">
+            <a href="../waterfall-effect/index.html">Next Illusion ›</a>
+          </div>
+          
+          <div class="submenu fit">Scroll 👇 to Understand</div>
+        </div>
+
+        <div class="the-toy ">
+          
+          <canvas id="canvas" class="hide"></canvas>
+          
+        </div>
+        <div class="instructions">
+          <div class="how-and-what">
+            <h2>How/What?</h2>
+            <p>Something is amiss, are they moving or not? How can this be.</p>
+          </div>
+          <div class="controls"></div>
+        </div>
+      </div>
+      <div class="ad right-ad themeA">
+        
+        <div data-pw-desk="sky_atf" id="pwDeskSkyAtf"></div>
+        <script type="text/javascript">
+          window.ramp.que.push(function () {
+            window.ramp.addTag('pwDeskSkyAtf')
+          })
+        </script>
+      </div>
+    </div>
+    <div class="mobile-ad">
+      
+      <div data-pw-mobi="leaderboard_atf" id="pwMobiLbAtf"></div>
+      <script type="text/javascript">
+        window.ramp.que.push(function () {
+          window.ramp.addTag('pwMobiLbAtf')
+        })
+      </script>
+    </div>
+    <div class="about">
+      <p><strong>What:</strong>
+This illusion is an example of the reverse phi phenomenon, fooling your brain into seeing motion when there is very little, that is, colors are changing but the primary object is not.</p>
+<div class="desktop-ad">
+    
+    <div data-pw-desk="leaderboard_btf" id="pwDeskLbBtf1"></div>
+    <script type="text/javascript">
+    window.ramp.que.push(function () {
+        window.ramp.addTag("pwDeskLbBtf1");
+    })
+    </script>
+</div>
+<p>This example I&rsquo;ve built is inspired by the Twitter user, @Jagarikin [1] who has posted multiple videos of similar effects including spirals and other shapes, that I also hope to re-create. However, I wanted an interactive version.</p>
+<p><strong>How To:</strong>
+As you move your mouse (or tap) around the central circle you should experience what will feel like the circles on the page changing direction, and in some ways the feeling that they&rsquo;re moving in said direction. There are a few fun things you can do with the settings too, like changing the speed of the color change, or the size of the circles, as well as changing the background which will significantly alter the effect.</p>
+<p>For me the different speeds along with interaction give me a great effect, but it&rsquo;s also cool to see that the effect persists and sometimes feels stronger when in grayscale. When in Grayscale you&rsquo;ll also be able to see the &ldquo;trick&rdquo; of the effect a little easier, as the colors are part of the distraction.</p>
+<p><strong>Explain it:</strong>
+Firstly I&rsquo;ll link to a great paper about this effect [3] and a quick quote, and then do my best explanation of how it works based on how I built this (again, based on Jagarikin&rsquo;s [2] video).</p>
+<blockquote>
+<p>Reversed apparent motion (or reversed phi) can be seen during a continuous dissolve between a positive and a spatially shifted negative version of the same image. Similar reversed effects can be seen in stereo when positive and spatially shifted negative images are presented separately to the two eyes or in a Vernier alignment task when the two images are juxtaposed one above the other.</p>
+</blockquote>
+<p>In this case, we have an RGB gradient collection that alternates between light and dark at the 25%, 50%, and 75% marks of the total gradient (100%) &hellip; we then apply this gradient to the circles with a small inset of 1 pixel to the 25% and the 75% which are rotated to the direction chosen. This means that at any given moment the circle will alternate on its directional edges light and dark, which causes the mind (when set to the right background!) to create a false movement.</p>
+<p>You&rsquo;ll also notice that the movement feels even stronger in the center, and when changing direction, perhaps due to the alternating patterns of the arrows and the circles.</p>
+<h3 id="cites-and-extras">Cites and Extras:</h3>
+<ul>
+<li>
+<p>[1] The Twitter user <a href="https://twitter.com/jagarikin">@Jagarikin</a> who posts neat illusions and unique code-art.</p>
+</li>
+<li>
+<p>[2] The first <a href="https://twitter.com/jagarikin/status/1612981322871615489">video</a> I had seen of this effect. By quickly changing the directions the effect feels very strong, compared to mine where you can control the direction.</p>
+</li>
+<li>
+<p>[3] Big ole paper on <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6661801/">Reversed Phi</a> &hellip; Usually I get bamboozled by these, and while this is quite bamboozling some solid graphics are explaining the effect and some of the science behind it.</p>
+</li>
+</ul>
+
+
+      <p class="disclaimer">
+        I've researched these optical illusions in my spare time but am clearly
+        not any kind of expert and my explainations are pretty smooth brained,
+        if you find something mis-cited, earlier examples, or general mistakes
+        please new let me know via <b>toymaker@toms.toys</b>, be kind!
+      </p>
+    </div>
+    <footer class="footer">
+      <a href="../index.html">optical.toys</a> <span>©</span>
+      <a href="https://toms.toys/">toms.toys</a>
+    </footer>
+    <script src="../../cdn.jsdelivr.net/npm/tweakpane%403.1.7/dist/tweakpane.min.js"></script>
+       
+    <script src="../js/reverse-phi.min.js"></script>
+    
+
+    <script async src="../../cdn.intergient.com/ramp_core.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N7X2KYKB2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5N7X2KYKB2');
+</script></body>
+
+<!-- Mirrored from optical.toys/reverse-phi-effect/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:48:08 GMT -->
+</html>

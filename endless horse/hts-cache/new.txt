@@ -1,0 +1,7 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:04:33	275/275	---M--	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2019:04:35%20GMT	http://endless.horse/robots.txt		(from )
+16:04:34	1948/1948	---M-Z	200	added ('OK')	text/html	etag:%2279c-57ed8938a2d61-gzip%22	http://endless.horse/	C:/Meus%20Sites/Endless%20Horse/endless.horse/index.html	(from )
+16:04:34	351/351	---M--	200	added ('OK')	image/png	etag:%2215f-51ab6311485d7%22	http://endless.horse/favicon.png	C:/Meus%20Sites/Endless%20Horse/endless.horse/favicon.png	(from http://endless.horse/)
+16:04:36	93636/93636	---M-Z	200	added ('OK')	application/javascript	etag:W/%2228feccc0-16dc4%22	http://code.jquery.com/jquery-1.8.3.min.js	C:/Meus%20Sites/Endless%20Horse/code.jquery.com/jquery-1.8.3.min.js	(from http://endless.horse/)
+16:04:36	9034/9034	---M-Z	200	added ('OK')	application/javascript	etag:%22234a-51ab631149577-gzip%22	http://endless.horse/jquery.jscroll.js	C:/Meus%20Sites/Endless%20Horse/endless.horse/jquery.jscroll.js	(from http://endless.horse/)
+16:04:37	680/680	---M-Z	200	added ('OK')	text/html	etag:%222a8-51ab631149577-gzip%22	http://endless.horse/legs.html	C:/Meus%20Sites/Endless%20Horse/endless.horse/legs.html	(from http://endless.horse/)

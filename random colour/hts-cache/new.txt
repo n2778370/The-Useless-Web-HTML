@@ -1,0 +1,4 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:41:41	201/201	---M--	404	error ('Not%20Found')	text/html	etag:%2265d1f44e-c9%22	https://randomcolour.com/robots.txt		(from )
+16:41:45	3114/3114	---M-Z	200	added ('OK')	text/html	etag:W/%2265d1f44e-c2a%22	https://randomcolour.com/	C:/Meus%20Sites/Random%20Colour/randomcolour.com/index.html	(from )
+16:41:46	198/198	---M--	200	added ('OK')	image/vnd.microsoft.icon	etag:%2265d1f44e-c6%22	https://randomcolour.com/favicon.ico	C:/Meus%20Sites/Random%20Colour/randomcolour.com/favicon.ico	(from https://randomcolour.com/)

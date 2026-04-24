@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:39:33	25/25	---M--	200	added ('OK')	text/plain	date:Sun,%2031%20Aug%202025%2018:39:35%20GMT	https://end.city/robots.txt		(from )
+15:39:33	4422/4422	---MCZ	200	added ('OK')	text/html	date:Sun,%2031%20Aug%202025%2018:39:35%20GMT	https://end.city/	C:/Meus%20Sites/End%20City/end.city/index.html	(from )

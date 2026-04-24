@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  
+<!-- Mirrored from memory.toys/flash/medium/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:38:11 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>Number Flash Challenge on Memory Toys - Medium</title>
+    <meta
+      name="description"
+      content="An Medium difficulty memory game where you'll need to recall the numbers you briefly see."
+    />
+
+    <script data-cfasync="false">
+  window.ramp = window.ramp || {}
+  window.ramp.que = window.ramp.que || []
+</script>
+<script
+  data-cfasync="false"
+  async
+  src="../../../cdn.intergient.com/1024872/74917/ramp_config.js"
+></script>
+<script data-cfasync="false">
+  window._pwGA4PageviewId = ''.concat(Date.now())
+  window.dataLayer = window.dataLayer || []
+  window.gtag =
+    window.gtag ||
+    function () {
+      dataLayer.push(arguments)
+    }
+  gtag('js', new Date())
+  gtag('config', 'G-S98NJQKYX3', { send_page_view: false })
+  gtag('event', 'ramp_js', {
+    send_to: 'G-S98NJQKYX3',
+    pageview_id: window._pwGA4PageviewId,
+  })
+</script>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    
+    <link rel="stylesheet" href="../../css/index.min.css" />
+
+    
+    <link rel="stylesheet" href="../../css/flash.min.css" />
+  </head>
+
+  <body class="game-body">
+    <header>
+      <span class="header-wrap header-item">
+        <a href="../../index.html">
+          <img src="../../bigbrain.png" alt="big brain" />
+          MEMORY TOYS
+        </a>
+        ›
+        <span> FLASH MEMORY </span>
+        ›
+        <span> Medium </span>
+      </span>
+      <span class="header-level"
+        ><span class="actual-level">memory level: <span></span></span
+      ></span>
+    </header>
+
+    <div class="smothometer">
+  <div class="smothometer__bar">
+    <img src="../../smoothbrain.png" alt="smooth brain" class="start" />
+    <div class="smothometer__bar__fill"></div>
+    <img src="../../bigbrain.png" alt="big brain" class="end" />
+  </div>
+</div>
+
+    <article>
+      <div class="sidebar">
+  <div class="sidebarItem">
+    <img src="../../emoji/brain.png" class="sidebar-image" />
+    Medium Flash Challenge
+  </div>
+  <div class="sidebarItem">A little trickier this time, again the game is relatively simple, you&#39;ll see some numers and need to type them back out. Now the times are shorter, the numbers are longer, and there&#39;s a few other small twists to keep you on your toes.
+</div>
+  
+  <div class="sidebarItem ad">
+    <div data-pw-desk="med_rect_atf" id="pwDeskMedRectAtf"></div>
+    <script type="text/javascript">
+      window.ramp.que.push(function () {
+        window.ramp.addTag('pwDeskMedRectAtf')
+      })
+    </script>
+  </div>
+  
+</div>
+
+
+      <div class="gameColumn">
+        <div class="game">
+          <canvas id="game-canvas" class="game-canvas"></canvas>
+          <div class="scoring">
+            <div class="lives">
+              <div class="label">Lives</div>
+              <div class="cards">
+                <div class="tile">
+                  <div class="card">
+                    <div class="cardFront heart"></div>
+                    <div class="cardBack skull"></div>
+                  </div>
+                </div>
+                <div class="tile">
+                  <div class="card">
+                    <div class="cardFront heart"></div>
+                    <div class="cardBack skull"></div>
+                  </div>
+                </div>
+                <div class="tile">
+                  <div class="card">
+                    <div class="cardFront heart"></div>
+                    <div class="cardBack skull"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="right">
+              <div class="level">
+                <div class="label">Lvl</div>
+                <div class="cards">
+                  <div class="card">
+                    <div class="cardFront">0</div>
+                    <div class="cardBack">1</div>
+                  </div>
+                </div>
+              </div>
+              <div class="set">
+                <div class="label">Set</div>
+                <div class="cards">
+                  <div class="card">
+                    <div class="cardFront">1</div>
+                    <div class="cardBack">2</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="game-board">
+            <div id="numberDisplay">123</div>
+            <input type="text" id="userInput" autofocus placeholder="" />
+            <span class="numberHint">type number + enter</span>
+          </div>
+        </div>
+        <div class="victoryModal">
+  <div class="victoryModalContent">
+    <div id="winOrLoseText" class="modalRow modalHeadline">
+      🎉 Congratulations! 🎉
+    </div>
+
+    <p class="modalRow modalTime">
+      Your time was
+      <span class="victoryTime"></span> seconds!
+    </p>
+
+    <p class="modalRow modalAccuracy">
+      Your accuracy was <span class="victoryAccuracy"></span>
+    </p>
+
+    <p class="modalRow modalLuck">
+      You had <span class="victoryLuck"></span> lucky guesses
+    </p>
+
+    <p class="modalRow modalMisc"></p>
+
+    <p class="modalRow modalChallenges">
+      You have completed <span class="victoryCompleted">2/3</span> of the
+      challenges
+    </p>
+  </div>
+  <div class="buttons">
+    <button id="victoryNew" class="modalButton">Go Again?</button>
+
+    
+    
+    <a href="../../index.html" class="modalButton">Others?</a>
+  </div>
+</div>
+<div class="victoryModalBlur"></div>
+
+      </div>
+    </article>
+
+    <script>
+      const difficultyFromParams = "medium";
+    </script>
+
+    
+    <script src="../../js/scoring.min.js"></script>
+
+    
+    <script src="../../js/index.min.js"></script>
+
+    
+    <script src="../../js/flash.min.js"></script>
+
+    <script
+  data-cfasync="false"
+  async
+  src="../../../cdn.intergient.com/ramp_core.js"
+></script>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9Z93QJCCWX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9Z93QJCCWX');
+</script></body>
+
+<!-- Mirrored from memory.toys/flash/medium/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:38:11 GMT -->
+</html>

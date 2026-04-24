@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:38:35	315/315	---M--	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2019:38:35%20GMT	https://maninthedark.com/robots.txt		(from )
+16:38:35	7097/7097	---M--	200	added ('OK')	text/html	date:Mon,%2026%20Sep%202022%2000:58:10%20GMT	https://maninthedark.com/	C:/Meus%20Sites/Man%20In%20The%20Dark/maninthedark.com/index.html	(from )
+16:38:36	4255065/4255065	---M-Z	200	added ('OK')	application/javascript	etag:%2260dbf4a5-9e0fb%22	https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js	C:/Meus%20Sites/Man%20In%20The%20Dark/cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js	(from https://maninthedark.com/)
+16:38:36	20765/20765	---M-Z	200	added ('OK')	application/javascript	etag:%225eb03e72-511d%22	https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js	C:/Meus%20Sites/Man%20In%20The%20Dark/cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js	(from https://maninthedark.com/)
+16:38:36	4912/4912	---M--	200	added ('OK')	application/javascript	date:Mon,%2026%20Sep%202022%2000:58:11%20GMT	https://maninthedark.com/sketch.js	C:/Meus%20Sites/Man%20In%20The%20Dark/maninthedark.com/sketch.js	(from https://maninthedark.com/)

@@ -1,0 +1,8 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:51:25	2138/2138	---M-Z	200	added ('OK')	text/html	date:Tue,%2020%20Oct%202020%2006:08:33%20GMT	https://smashthewalls.com/	C:/Meus%20Sites/Smash%20The%20Walls/smashthewalls.com/index.html	(from )
+15:51:25	21376/21376	---M--	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2018:51:27%20GMT	https://smashthewalls.com/robots.txt		(from )
+15:51:25	1150/1150	---M-Z	200	added ('OK')	image/x-icon	date:Tue,%2020%20Oct%202020%2006:08:33%20GMT	https://smashthewalls.com/favicon.ico	C:/Meus%20Sites/Smash%20The%20Walls/smashthewalls.com/favicon.ico	(from https://smashthewalls.com/)
+15:51:25	447515/447515	---M-Z	200	added ('OK')	image/png	date:Tue,%2020%20Oct%202020%2006:08:33%20GMT	https://smashthewalls.com/share.png	C:/Meus%20Sites/Smash%20The%20Walls/smashthewalls.com/share.png	(from https://smashthewalls.com/)
+15:51:25	1187/1187	---M-Z	200	added ('OK')	text/css	date:Tue,%2020%20Oct%202020%2006:08:33%20GMT	https://smashthewalls.com/styles.css	C:/Meus%20Sites/Smash%20The%20Walls/smashthewalls.com/styles.css	(from https://smashthewalls.com/)
+15:51:26	552149/552149	---M-Z	200	added ('OK')	application/javascript	etag:%225eb03ffc-86cd5%22	https://cdnjs.cloudflare.com/ajax/libs/three.js/100/three.min.js	C:/Meus%20Sites/Smash%20The%20Walls/cdnjs.cloudflare.com/ajax/libs/three.js/100/three.min.js	(from https://smashthewalls.com/)
+15:51:26	391399/391399	---M-Z	200	added ('OK')	text/javascript	date:Tue,%2020%20Oct%202020%2006:08:33%20GMT	https://smashthewalls.com/app.js	C:/Meus%20Sites/Smash%20The%20Walls/smashthewalls.com/app.js	(from https://smashthewalls.com/)

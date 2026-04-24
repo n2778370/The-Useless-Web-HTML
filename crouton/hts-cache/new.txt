@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:56:13	36/36	---M--	200	added ('OK')	text/plain	etag:%2224-4f5d814064771%22	https://crouton.net/robots.txt		(from )
+16:56:13	122/122	---M-Z	200	added ('OK')	text/html	etag:%227a-4fa5650ae0103-gzip%22	https://crouton.net/	C:/Meus%20Sites/Crouton/crouton.net/index.html	(from )

@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.onesignal.com	TRUE	/	FALSE	1999999999	__cf_bm	baapQ.gka15dQz4_8.T58cijlnu0krRx41HJE6tIz7M-1756669953-1.0.1.1-pDPrkysZxwzjenLdIufSSPg9JhWaY6m2WHSa0yhhDrQu09zA3rvnBp4al4rhOSoIU56zJAtftbxsNsM7IPMhbbCoIztNf9n6kmmJlNhv94k
+cdn.onesignal.com	TRUE	/	FALSE	1999999999	SameSite	None
+

@@ -1,0 +1,48 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 31 Aug 2025 15:46:54 at https://alwaysjudgeabookbyitscover.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://alwaysjudgeabookbyitscover.com/ -O1 "C:\Meus Sites\Always Judge a Book With Cover" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:47:09	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/)
+15:47:25	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/how-to-talk-to-your-cat-about-gun-safety/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/how-to-talk-to-your-cat-about-gun-safety/)
+15:47:25	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/outwitting-squirrels-101-cunning-stratagems/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/outwitting-squirrels-101-cunning-stratagems/)
+15:47:25	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/guides/coloring-books/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/guides/coloring-books/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/how-to-survive-a-garden-gnome-attack/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/how-to-survive-a-garden-gnome-attack/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/eating-people-is-wrong/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/eating-people-is-wrong/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/how-to-raise-your-i.q.-by-eating-gifted-children/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/how-to-raise-your-i.q.-by-eating-gifted-children/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/crafting-with-cat-hair-cute-handicrafts-to-make-with-your-cat/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/crafting-with-cat-hair-cute-handicrafts-to-make-with-your-cat/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/crap-taxidermy/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/crap-taxidermy/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/the-field-guide-to-dumb-birds-of-north-america/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/the-field-guide-to-dumb-birds-of-north-america/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/microwave-for-one/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/microwave-for-one/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/extreme-ironing/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/extreme-ironing/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/crocheting-adventures-with-hyperbolic-planes/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/crocheting-adventures-with-hyperbolic-planes/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/the-manly-art-of-knitting/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/the-manly-art-of-knitting/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/dancing-with-cats./safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/dancing-with-cats./)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/dont-sit-on-the-baby/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/dont-sit-on-the-baby/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/the-stray-shopping-carts-of-eastern-north-america/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/the-stray-shopping-carts-of-eastern-north-america/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/be-bold-with-bananas./safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/be-bold-with-bananas./)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/identifying-wood/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/identifying-wood/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/a-million-random-digits-with-100000-normal-deviates/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/a-million-random-digits-with-100000-normal-deviates/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/all-that-the-rain-promises-and-more/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/all-that-the-rain-promises-and-more/)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/sun-beams-may-be-extracted-from-cucumbers-but-the-process-is-tedious./safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/sun-beams-may-be-extracted-from-cucumbers-but-the-process-is-tedious./)
+15:47:27	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/2/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/2/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/terms/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/terms/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/privacy/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/privacy/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/guides/coloring-books/florida-man-coloring-book/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/guides/coloring-books/florida-man-coloring-book/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/guides/coloring-books/people-of-walmart-coloring-book/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/guides/coloring-books/people-of-walmart-coloring-book/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/guides/coloring-books/adult-swearing-coloring-book/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/guides/coloring-books/adult-swearing-coloring-book/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/guides/coloring-books/knee-surgery-coloring-book/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/guides/coloring-books/knee-surgery-coloring-book/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/guides/coloring-books/pooping-farting-swearing-animals-coloring-book/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/guides/coloring-books/pooping-farting-swearing-animals-coloring-book/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/anybody-can-be-cool-but-awesome-takes-practice/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/anybody-can-be-cool-but-awesome-takes-practice/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/do-it-yourself-coffins-for-pets-and-people/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/do-it-yourself-coffins-for-pets-and-people/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/walmart-atlas/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/walmart-atlas/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/how-to-make-a-towel-monkey-and-other-cruise-ship-favorites/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/how-to-make-a-towel-monkey-and-other-cruise-ship-favorites/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/mom-is-dating-weird-wayne/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/mom-is-dating-weird-wayne/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/people-who-dont-know-theyre-dead-how-they-attach-themselves-to-unsuspecting-bystanders-and-what-to-do-about-it/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/people-who-dont-know-theyre-dead-how-they-attach-themselves-to-unsuspecting-bystanders-and-what-to-do-about-it/)
+15:47:30	Error: 	"Not Found" (404) at link https://alwaysjudgeabookbyitscover.com/better-never-to-have-been-the-harm-of-coming-into-existence/safari-tab-icon.svg (from https://alwaysjudgeabookbyitscover.com/better-never-to-have-been-the-harm-of-coming-into-existence/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 36 seconds : 120 links scanned, 82 files written (5966486 bytes overall) [5601473 bytes received at 155596 bytes/sec], 716374 bytes transferred using HTTP compression in 82 files, ratio 28%
+(37 errors, 0 warnings, 0 messages)

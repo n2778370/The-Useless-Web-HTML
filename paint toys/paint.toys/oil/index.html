@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+  
+<!-- Mirrored from paint.toys/oil/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:59:03 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <title>Paint with Oils</title>
+    <meta
+      name="description"
+      content="Paint with oils with this interactive painting toy, a little random but you're in control. Embrace your inner Jackson Pollock, don't think, just paint!"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script>
+      window.ramp = window.ramp || {}
+      window.ramp.que = window.ramp.que || []
+      window.ramp.forcePath = '160x600'
+    </script>
+    <script
+      async
+      src="../../cdn.intergient.com/1024872/74068/ramp_config.js"
+    ></script>
+    <script>
+      window._pwGA4PageviewId = "".concat(Date.now())
+      window.dataLayer = window.dataLayer || []
+      window.gtag =
+        window.gtag ||
+        function () {
+          dataLayer.push(arguments)
+        }
+      gtag("js", new Date())
+      gtag("config", "G-CEFZJ359V8", { send_page_view: false })
+      gtag("event", "ramp_js", {
+        send_to: "G-CEFZJ359V8",
+        pageview_id: window._pwGA4PageviewId,
+      })
+    </script>
+
+    <link href="../apps.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="index.js"></script>
+  </head>
+
+  <body class="paint-app">
+    <div class="painting">
+      <div class="ui top-left">
+        <a class="icon" href="../index.html">
+          <img src="../assets/art-icon.png" />
+        </a>
+      </div>
+      <div class="ui top-right">
+        <a class="icon" href="about/index.html">
+          <img src="../assets/icon-hand.png" />
+        </a>
+        <a class="icon save">
+          <img class="smaller" src="../assets/icon-disk.png" />
+        </a>
+        <a class="icon trash">
+          <img class="smaller" src="../assets/icon-trash.png" />
+        </a>
+      </div>
+
+      <div class="canvas-wrapper">
+        <canvas id="canvas" class="primary"></canvas>
+        <div class="tip">Click and Drag to Paint with Oils<br><br>Embrace your inner Jackson Pollock, don't think, just paint!</div>
+      </div>
+    <div class="tools">
+      <div class="color tool tool-1">
+        <div class="tool-button">
+          <div class="tool-button-icon">
+            <div
+              class="tool-button-icon-inner"
+              style="background-color: #326df5"
+            >
+              <input
+                class="input-field color-input"
+                type="color"
+                value="#326df5"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="color tool tool-2">
+        <div class="tool-button">
+          <div class="tool-button-icon">
+            <div
+              class="tool-button-icon-inner"
+              style="background-color: #ffffff"
+            >
+              <input
+                class="input-field color-input"
+                type="color"
+                value="#ffffff"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="mon">
+      <div class="mon-inner">
+        <div class="sidebar-head">
+          <a href="../index.html">Paint <img src="../assets/art-icon.png" /> Toys</a>
+          <a href="../index.html" class="more">👈 for more toys</a>
+        </div>
+        <div class="mon-ad">
+          <div data-pw-desk="sky_atf" id="pwDeskSkyAtf"></div>
+          <script type="text/javascript">
+            window.ramp.que.push(function () {
+              window.ramp.addTag("pwDeskSkyAtf")
+            })
+          </script>
+        </div>
+        <div class="sidebar-footer">
+          <a href="https://toms.toys/">© toms.toys ⍟</a>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-mon">
+      <!--  [Mobile]leaderboard_atf -->
+      <div data-pw-mobi="leaderboard_atf" id="pwMobiLbAtf"></div>
+      <script type="text/javascript">
+        window.ramp.que.push(function () {
+            window.ramp.addTag("pwMobiLbAtf");
+        })
+      </script>
+    </div>
+    <script>
+        var app = new OilPainting();
+        app.initialize();
+
+        const tools = document.querySelectorAll(".tool-button");
+        tools.forEach(function (tool) {
+          tool.addEventListener("click", (e) => {
+            e.target.closest(".tool").classList.toggle("open");
+
+            e.target.closest(".tool").querySelector("input")?.click();
+            e.target.closest(".tool").querySelector("input")?.focus();
+          });
+        });
+
+        const inputs = document.querySelectorAll(".input-field");
+        inputs.forEach(function (input) {
+          input.addEventListener("blur", (e) => {
+            e.target.closest(".tool").classList.toggle("open");
+          });
+        });
+
+        let input = document.querySelector(".tool-1 .color-input");
+        input.addEventListener("input", (e) => {
+          app.setColor(e.target.value);
+          e.target.closest(".tool-button-icon-inner").style.backgroundColor =
+            e.target.value;
+        });
+
+        let input2 = document.querySelector(".tool-2 .color-input");
+        input2.addEventListener("input", (e) => {
+          app.fillBackground(e.target.value);
+          e.target.closest(".tool-button-icon-inner").style.backgroundColor =
+            e.target.value;
+        });
+
+        document.querySelector('.trash').addEventListener('click', () => {
+          app.fillBackground(document.querySelector(".tool-2 .color-input").value);
+        });
+
+        function save() {
+          let downloadLink = document.createElement("a");
+          downloadLink.setAttribute("download", "paint-toys-oil-paint.html");
+          let canvas = document.getElementById("canvas");
+          canvas.toBlob(function (blob) {
+            let url = URL.createObjectURL(blob);
+            downloadLink.setAttribute("href", url);
+            downloadLink.click();
+          });
+        }
+
+        let saveInput = document
+          .querySelector(".save")
+          .addEventListener("click", () => {
+            save();
+          });
+    </script>
+    <script async src="../../cdn.intergient.com/ramp_core.js"></script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VJBRK9986D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VJBRK9986D');
+</script></body>
+
+<!-- Mirrored from paint.toys/oil/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:59:06 GMT -->
+</html>

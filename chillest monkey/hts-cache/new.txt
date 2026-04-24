@@ -1,0 +1,4 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:58:37	83/83	---M--	404	error ('Not%20Found')	text/html	etag:%22894a49625c775ffc1e290dfca018b1be%22	http://chillestmonkey.com/robots.txt		(from )
+16:58:37	2069/2069	---M--	200	added ('OK')	text/html	etag:%2286cbca6d823e0108d1376494b78d4f86%22	http://chillestmonkey.com/	C:/Meus%20Sites/Chillest%20Monkey/chillestmonkey.com/index.html	(from )
+16:59:39	1536945/1536945	---M--	200	added ('OK')	image/gif	etag:%2231086f73ab1de29f8f45631e2324c114%22	http://chillestmonkey.com/img/monkey.gif	C:/Meus%20Sites/Chillest%20Monkey/chillestmonkey.com/img/monkey.gif	(from http://chillestmonkey.com/)

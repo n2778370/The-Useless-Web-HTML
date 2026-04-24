@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:55:35	178/178	---MC-	301	error ('Moved%20Permanently')	text/html	date:Sun,%2031%20Aug%202025%2019:55:37%20GMT	http://strobe.cool/robots.txt		(from )
+16:55:35	178/178	---MC-	301	error ('Moved%20Permanently')	text/html	date:Sun,%2031%20Aug%202025%2019:55:38%20GMT	http://strobe.cool/	C:/Meus%20Sites/Strobe%20Illusion/strobe.cool/index.html	(from )

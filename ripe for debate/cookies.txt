@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.ripefordebate.com	TRUE	/	FALSE	1999999999	__session	eyJjdXJyZW50QmFuYW5hIjoyLCJhdmFpbGFibGVCYW5hbmFzIjoiWzEsMyw0LDUsNiw3LDhdIiwidG90YWxCYW5hbmFzU2VsZWN0ZWQiOjIwNjYzMCwibGFzdERpcmVjdGlvbk1vdmVkIjoidXAifQ%3D%3D.LDsR3QApmOdkegDwkhkSNI%2Bi1OR90m7aBghT1f81Ixg
+www.ripefordebate.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+  
+<!-- Mirrored from paint.toys/mondrian/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:59:08 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <title>Paint Mondrian Styled Art</title>
+    <meta
+      name="description"
+      content="Paint like Piet Mondrian with this interactive painting toy. It might be tricky to get perfect, but no art is."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script>
+      window.ramp = window.ramp || {}
+      window.ramp.que = window.ramp.que || []
+      window.ramp.forcePath = '160x600'
+    </script>
+    <script
+      async
+      src="../../cdn.intergient.com/1024872/74068/ramp_config.js"
+    ></script>
+    <script>
+      window._pwGA4PageviewId = "".concat(Date.now())
+      window.dataLayer = window.dataLayer || []
+      window.gtag =
+        window.gtag ||
+        function () {
+          dataLayer.push(arguments)
+        }
+      gtag("js", new Date())
+      gtag("config", "G-CEFZJ359V8", { send_page_view: false })
+      gtag("event", "ramp_js", {
+        send_to: "G-CEFZJ359V8",
+        pageview_id: window._pwGA4PageviewId,
+      })
+    </script>
+
+    <link href="../apps.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body class="paint-app">
+    <div class="painting">
+      <div class="ui top-left">
+        <a class="icon" href="../index.html">
+          <img src="../assets/art-icon.png" />
+        </a>
+      </div>
+      <div class="ui top-right">
+        <a class="icon" href="about/index.html">
+          <img src="../assets/icon-hand.png" />
+        </a>
+        <a class="icon save">
+          <img class="smaller" src="../assets/icon-disk.png" />
+        </a>
+        <a class="icon trash">
+          <img class="smaller" src="../assets/icon-trash.png" />
+        </a>
+      </div>
+      <div class="canvas-wrapper">
+        <canvas id="canvas" class="primary"></canvas>
+        <div class="tip">Click anywhere to start creating art!<br><br>The random adds some fun, but you'll need to be deliberate to recreate Mondrians works.</div>
+      </div>
+    </div>
+    <div class="mon">
+      <div class="mon-inner">
+        <div class="sidebar-head">
+          <a href="../index.html">Paint <img src="../assets/art-icon.png" /> Toys</a>
+          <a href="../index.html" class="more">👈 for more toys</a>
+        </div>
+        <div class="mon-ad">
+          <div data-pw-desk="sky_atf" id="pwDeskSkyAtf"></div>
+          <script type="text/javascript">
+            window.ramp.que.push(function () {
+              window.ramp.addTag("pwDeskSkyAtf")
+            })
+          </script>
+        </div>
+        <div class="sidebar-footer">
+          <a href="https://toms.toys/">© toms.toys ⍟</a>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-mon">
+      <!--  [Mobile]leaderboard_atf -->
+      <div data-pw-mobi="leaderboard_atf" id="pwMobiLbAtf"></div>
+      <script type="text/javascript">
+        window.ramp.que.push(function () {
+            window.ramp.addTag("pwMobiLbAtf");
+        })
+      </script>
+    </div>
+    <script>
+      window.onload = function () {
+        document.querySelector('.trash').addEventListener('click', () => {
+          window.resetRectangles()
+        });
+
+        function save() {
+          let downloadLink = document.createElement("a");
+          downloadLink.setAttribute("download", "paint-toys-montrian-art.html");
+          let canvas = document.getElementById("canvas");
+          canvas.toBlob(function (blob) {
+            let url = URL.createObjectURL(blob);
+            downloadLink.setAttribute("href", url);
+            downloadLink.click();
+          });
+        }
+
+        let saveInput = document
+          .querySelector(".save")
+          .addEventListener("click", () => {
+            save();
+          });
+      };
+    </script>
+    <script type="text/javascript" src="index.js"></script>
+    <script async src="../../cdn.intergient.com/ramp_core.js"></script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VJBRK9986D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VJBRK9986D');
+</script></body>
+
+<!-- Mirrored from paint.toys/mondrian/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:59:09 GMT -->
+</html>

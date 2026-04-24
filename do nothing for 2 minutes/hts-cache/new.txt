@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:36:28	0/0	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2031%20Aug%202025%2018:36:32%20GMT	http://www.donothingfor2minutes.com/robots.txt		(from )
+15:36:29	0/0	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2031%20Aug%202025%2018:36:32%20GMT	http://www.donothingfor2minutes.com/	C:/Meus%20Sites/Do%20Nothing%20for%202%20Minutes/www.donothingfor2minutes.com/index.html	(from )

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    
+<!-- Mirrored from www.omfgdogs.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:18:50 GMT -->
+<head>
+        <title>OMFGDOGS</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="omfgdogs.css" />
+    </head>
+
+    <body>
+        <div id="overlay" class="container" onclick="off()">
+            <a href="#" class="playBut" role="button" aria-label="Start the music and unleash the dogs!" onclick="off(); return false;">
+				<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="213.7px" height="213.7px" viewBox="0 0 213.7 213.7" xml:space="preserve">
+
+                    <polygon class='triangle' id="XMLID_18_" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+                        73.5,62.5 148.5,105.8 73.5,149.1 "/>
+
+                    <circle class='circle' id="XMLID_17_" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" cx="106.8" cy="106.8" r="103.3"/>
+                </svg>
+            </a>
+        </div>
+
+        <audio id="omfgaudio" loop>
+            <source src="omfgdogs.mp3" type="audio/mpeg">
+			Your browser does not support the audio element.
+        </audio>
+
+		<script type="text/javascript">
+			let startTime;
+			let runtimeInterval;
+
+			function off() {
+				const overlay = document.getElementById("overlay");
+				overlay.style.transition = "opacity 0.5s ease-out";
+				overlay.style.opacity = "0";
+				setTimeout(() => {
+					overlay.style.display = "none";
+				}, 500);
+
+				const audio = document.getElementById("omfgaudio");
+				audio.play();
+
+				startTime = Date.now();
+				runtimeInterval = setInterval(updateRuntime, 1000);
+				document.getElementById("runtime").style.display = "block";
+			}
+
+			function updateRuntime() {
+				const elapsed = Math.floor((Date.now() - startTime) / 1000);
+				document.getElementById("runtime").textContent = `Dogs have been running for ${elapsed} second${elapsed !== 1 ? 's' : ''}.`;
+			}
+		</script>
+
+        <div id="footer">
+            <div id="footer-left">
+                [ <a href="http://escism.net/" target="_blank" rel="noopener noreferrer">escism.net</a> ] [ <a href="https://piemap.au/" target="_blank" rel="noopener noreferrer">🥧</a> ]
+            </div>
+			<div id="runtime">Dogs have been running for 0 seconds.</div>
+            <div id="footer-right" >
+                <div id="helptext">
+                    [ help keep all the dogs running! ]
+                </div>
+                <div class="donate">
+                    <a href="https://lortsmith.com/support-our-work/donations/" target="_blank" rel="noopener noreferrer"><img src="ls.png" width="25px" alt="Donate to Lort Smith"/></a>
+                </div>
+                <div class="donate">
+                    <a href="https://dogshome.com/donatenow/" target="_blank" rel="noopener noreferrer"><img src="ldh.png" width="25px" alt="Donate to Lost Dogs Home"/></a>
+                </div>
+                <div class="donate">
+                    <a href="https://www.gumtreegreys.com.au/donate/" target="_blank" rel="noopener noreferrer"><img src="gg.png" width="25px" alt="Donate to Gumtree Greys"/></a>
+                </div>
+            </div>
+        </div>
+        <script type="module" src="js/wat.js"></script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4483e87bc86a4529b238b1ec3f7e3c3c","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+<!-- Mirrored from www.omfgdogs.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:18:52 GMT -->
+</html>

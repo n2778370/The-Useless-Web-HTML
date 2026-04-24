@@ -1,0 +1,8 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:30:26	315/315	---M--	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2018:30:28%20GMT	https://greatbignothing.com/robots.txt		(from )
+15:30:26	1814/1814	---M-Z	200	added ('OK')	text/html	etag:%22716-57dcc9d18c580-gzip%22	https://greatbignothing.com/	C:/Meus%20Sites/Great%20Big%20Nothing/greatbignothing.com/index.html	(from )
+15:30:26	35760/35760	---M--	200	added ('OK')	image/png	etag:%228bb0-4d43556e44bc0%22	https://greatbignothing.com/icon.png	C:/Meus%20Sites/Great%20Big%20Nothing/greatbignothing.com/icon.png	(from https://greatbignothing.com/)
+15:30:27	894/894	---M--	200	added ('OK')	image/vnd.microsoft.icon	etag:%2237e-4d4207eb9f240%22	https://greatbignothing.com/favicon.ico	C:/Meus%20Sites/Great%20Big%20Nothing/greatbignothing.com/favicon.ico	(from https://greatbignothing.com/)
+15:30:27	15103/15103	---M--	200	added ('OK')	image/gif	etag:%223aff-4d42080ee8580%22	https://greatbignothing.com/gb.gif	C:/Meus%20Sites/Great%20Big%20Nothing/greatbignothing.com/gb.gif	(from https://greatbignothing.com/)
+15:30:27	2686/2686	---M--	200	added ('OK')	text/css	etag:%22a7e-6140be8407c80%22	https://greatbignothing.com/assets/greatbignothing.css	C:/Meus%20Sites/Great%20Big%20Nothing/greatbignothing.com/assets/greatbignothing.css	(from https://greatbignothing.com/)
+15:30:27	1266/1266	---M--	200	added ('OK')	text/javascript	etag:%224f2-4d435901cbbc0%22	https://greatbignothing.com/source/clouds.js	C:/Meus%20Sites/Great%20Big%20Nothing/greatbignothing.com/source/clouds.js	(from https://greatbignothing.com/)

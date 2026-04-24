@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+17:01:31	26/26	---M--	200	added ('OK')	text/plain	etag:%221a-46ba1bc9aa240%22	https://iamawesome.com/robots.txt		(from )
+17:01:31	10/10	---M--	200	added ('OK')	text/html	etag:%22a-410882ae3a000%22	https://iamawesome.com/	C:/Meus%20Sites/Awesome/iamawesome.com/index.html	(from )

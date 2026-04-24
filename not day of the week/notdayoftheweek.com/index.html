@@ -1,0 +1,40 @@
+
+<!-- Mirrored from notdayoftheweek.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:26:36 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+	<title>Not Day of the Week</title>	
+	<link href="icon.png" rel="shortcut icon"/>
+	<style>
+		p {
+			font-size: 3em;
+			font-family: Arial;
+		}
+		.corner {
+			position: fixed;
+			right: 0;
+			bottom: 0;
+			padding: 10px;
+			text-align: right;
+		}
+		.corner a {
+			text-decoration: none;
+			color: blue;
+		}
+	</style>
+</head>
+<body>
+	<p id="text"></p>
+	
+	<div class="corner">
+		<a href="fancy.html">Fancy Styling</a>
+	</div>
+	
+	<script>
+		var day = notDay = new Date().getDay();
+		while(day == notDay){
+		notDay = Math.floor(Math.random() * 7);
+		}
+		var days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+		document.getElementById("text").innerHTML = "It's not " + days[notDay] + ".";
+	</script>
+</body>

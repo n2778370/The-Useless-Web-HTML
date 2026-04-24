@@ -1,0 +1,8 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:02:37	3612/3612	---MCZ	200	added ('OK')	text/html	etag:%225e8c71a4b10670c614e1806654cd4e21-ssl-df%22	https://checkbox.toys/scale/	C:/Meus%20Sites/Checkbox%20Toys/checkbox.toys/scale/index.html	(from )
+16:02:37	67/67	---M--	200	added ('OK')	text/plain	etag:%220c7fe493d99770ce206c22a07e976a20-ssl%22	https://checkbox.toys/robots.txt		(from )
+16:02:38	18159/18159	---MCZ	200	added ('OK')	application/javascript	date:Sun,%2031%20Aug%202025%2019:02:41%20GMT	http://cdn.intergient.com/1024872/74070/ramp_config.js	C:/Meus%20Sites/Checkbox%20Toys/cdn.intergient.com/1024872/74070/ramp_config.js	(from https://checkbox.toys/scale/)
+16:02:40	10187/10187	---MCZ	200	added ('OK')	text/css	etag:%22f88d5848ad4a5dc0b7002b59e9cc964d-ssl-df%22	https://checkbox.toys/style.css	C:/Meus%20Sites/Checkbox%20Toys/checkbox.toys/style.css	(from https://checkbox.toys/scale/)
+16:02:40	3061/3061	---MCZ	200	added ('OK')	application/javascript	date:Sun,%2031%20Aug%202025%2019:02:41%20GMT	http://cdn.intergient.com/ramp_core.js	C:/Meus%20Sites/Checkbox%20Toys/cdn.intergient.com/ramp_core.js	(from https://checkbox.toys/scale/)
+16:02:40	2984/2984	---M-Z	200	added ('OK')	application/javascript	etag:%221001ef3187ee9c380aa4eb2368530795-ssl-df%22	https://checkbox.toys/js/scores.js	C:/Meus%20Sites/Checkbox%20Toys/checkbox.toys/js/scores.js	(from https://checkbox.toys/scale/)
+16:02:42	4517/4517	---MCZ	200	added ('OK')	application/javascript	etag:%221669b1c01d602f17776f268d797388fb-ssl-df%22	https://checkbox.toys/js/line.js	C:/Meus%20Sites/Checkbox%20Toys/checkbox.toys/js/line.js	(from https://checkbox.toys/scale/)

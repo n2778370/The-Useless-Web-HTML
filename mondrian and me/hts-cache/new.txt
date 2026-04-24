@@ -1,0 +1,4 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:46:05	1339/1339	---M-Z	404	error ('Not%20Found')	text/html	etag:1612644938-ssl-df	https://mondrianandme.com/robots.txt		(from )
+15:46:05	5623/5623	---MCZ	200	added ('OK')	text/html	etag:%2201f33b505e2e08f8cccdd0c6cd9c233a-ssl-df%22	https://mondrianandme.com/	C:/Meus%20Sites/Mondrian%20and%20Me/mondrianandme.com/index.html	(from )
+15:46:06	2707/2707	---M-Z	200	added ('OK')	application/javascript	etag:%223ed3e76d0655599e7655bbad1d1f5d7b-ssl-df%22	https://mondrianandme.com/index.js	C:/Meus%20Sites/Mondrian%20and%20Me/mondrianandme.com/index.js	(from https://mondrianandme.com/)

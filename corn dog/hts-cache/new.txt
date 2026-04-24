@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:49:49	5254/5254	---MCZ	404	error ('Not%20Found')	text/html	etag:W/%2264d39a40-24a3%22	http://corndog.io/robots.txt		(from )
+15:49:50	1909/1909	---MCZ	200	added ('OK')	text/html	etag:W/%226627ebe2-775%22	http://corndog.io/	C:/Meus%20Sites/Corn%20Dog/corndog.io/index.html	(from )
+15:49:50	3743/3743	---M--	200	added ('OK')	image/png	etag:%226627ebe3-e9f%22	http://corndog.io/corndog-tile-1.png	C:/Meus%20Sites/Corn%20Dog/corndog.io/corndog-tile-1.png	(from http://corndog.io/)
+15:49:50	2540/2540	---M--	200	added ('OK')	image/png	etag:%226627ebe2-9ec%22	http://corndog.io/corndog-tile.png	C:/Meus%20Sites/Corn%20Dog/corndog.io/corndog-tile.png	(from http://corndog.io/)
+15:49:51	4602/4602	---M--	200	added ('OK')	image/png	etag:%226627ebe3-11fa%22	http://corndog.io/corndog-tile-2.png	C:/Meus%20Sites/Corn%20Dog/corndog.io/corndog-tile-2.png	(from http://corndog.io/)

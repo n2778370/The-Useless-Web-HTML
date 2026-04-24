@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+  
+<!-- Mirrored from paint.toys/calligram/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:40:57 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <title>Paint with Text | Calligram Creator</title>
+    <meta
+      name="description"
+      content="Combine poetry with brush strokes with this unique form that can only really exist digitally."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script>
+      window.ramp = window.ramp || {}
+      window.ramp.que = window.ramp.que || []
+      window.ramp.forcePath = '160x600'
+    </script>
+    <script
+      async
+      src="../../cdn.intergient.com/1024872/74068/ramp_config.js"
+    ></script>
+    <script>
+      window._pwGA4PageviewId = "".concat(Date.now())
+      window.dataLayer = window.dataLayer || []
+      window.gtag =
+        window.gtag ||
+        function () {
+          dataLayer.push(arguments)
+        }
+      gtag("js", new Date())
+      gtag("config", "G-CEFZJ359V8", { send_page_view: false })
+      gtag("event", "ramp_js", {
+        send_to: "G-CEFZJ359V8",
+        pageview_id: window._pwGA4PageviewId,
+      })
+    </script>
+
+    <script src="index.js"></script>
+    <link href="../apps.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body class="paint-app">
+    <div class="painting">
+      <div class="ui top-left">
+        <a class="icon" href="https://paint.toys/">
+          <img src="../assets/art-icon.png" />
+        </a>
+      </div>
+      <div class="ui top-right">
+        <a class="icon" href="about/index.html">
+          <img src="../assets/icon-hand.png" />
+        </a>
+        <a class="icon save">
+          <img class="smaller" src="../assets/icon-disk.png" />
+        </a>
+        <a class="icon trash">
+          <img class="smaller" src="../assets/icon-trash.png" />
+        </a>
+      </div>
+      <div class="canvas-wrapper">
+        <canvas id="canvas" class="primary"></canvas>
+        <div class="tip">Click and Drag to Paint with Words.<br><br>The art of calligrams are tricky, but very beautiful.</div>
+      </div>
+      <div class="tools">
+        <div class="color tool tool-1">
+          <div class="tool-button">
+            <div class="tool-button-icon">
+              <div
+                class="tool-button-icon-inner"
+                style="background-color: #000000"
+              >
+                <input
+                  class="input-field color-input"
+                  type="color"
+                  value="#000000"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text tool tool-2">
+          <div class="tool-button">
+            <div class="tool-button-icon">
+              <div class="tool-button-icon-inner">a</div>
+            </div>
+          </div>
+          <div class="controls">
+            <textarea class="input-field text-input">There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it: a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. 'Very uncomfortable for the Dormouse,' thought Alice; 'only, as it's asleep, I suppose it doesn't mind.'</textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mon">
+      <div class="mon-inner">
+        <div class="sidebar-head">
+          <a href="https://paint.toys/">Paint <img src="../assets/art-icon.png" /> Toys</a>
+          <a href="https://paint.toys/" class="more">👈 for more toys</a>
+        </div>
+        <div class="mon-ad">
+          <div data-pw-desk="sky_atf" id="pwDeskSkyAtf"></div>
+          <script type="text/javascript">
+            window.ramp.que.push(function () {
+              window.ramp.addTag("pwDeskSkyAtf")
+            })
+          </script>
+        </div>
+        <div class="sidebar-footer">
+          <a href="https://toms.toys/">© toms.toys ⍟</a>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-mon">
+      <!--  [Mobile]leaderboard_atf -->
+      <div data-pw-mobi="leaderboard_atf" id="pwMobiLbAtf"></div>
+      <script type="text/javascript">
+        window.ramp.que.push(function () {
+            window.ramp.addTag("pwMobiLbAtf");
+        })
+      </script>
+    </div>
+
+    <script>
+      window.onload = function () {
+        var texter = new Texter();
+        texter.initialize();
+        (function Tools() {
+          const tools = document.querySelectorAll(".tool-button");
+          tools.forEach(function (tool) {
+            tool.addEventListener("click", (e) => {
+              e.target.closest(".tool").classList.toggle("open");
+
+              e.target.closest(".tool").querySelector("input")?.click();
+              e.target.closest(".tool").querySelector("input")?.focus();
+              e.target.closest(".tool").querySelector("textarea")?.focus();
+            });
+          });
+
+          const inputs = document.querySelectorAll(".input-field");
+          inputs.forEach(function (input) {
+            input.addEventListener("blur", (e) => {
+              e.target.closest(".tool").classList.toggle("open");
+            });
+          });
+
+          let input = document.querySelector(".color-input");
+          input.addEventListener("input", (e) => {
+            texter.applyNewColor(e.target.value);
+            e.target.closest(".tool-button-icon-inner").style.backgroundColor =
+              e.target.value;
+          });
+
+          let textInput = document.querySelector(".text-input");
+          textInput.addEventListener("change", (e) => {
+            texter.setText(e.target.value);
+          });
+
+          function save() {
+            let downloadLink = document.createElement("a");
+            downloadLink.setAttribute("download", "paint-toys-text-art.html");
+            let canvas = document.getElementById("canvas");
+            canvas.toBlob(function (blob) {
+              let url = URL.createObjectURL(blob);
+              downloadLink.setAttribute("href", url);
+              downloadLink.click();
+            });
+          }
+
+          let saveInput = document
+            .querySelector(".save")
+            .addEventListener("click", () => {
+              save();
+            });
+
+          document.querySelector(".trash").addEventListener("click", () => {
+            texter.fillBackground();
+          });
+        })();
+      };
+    </script>
+    <script async src="../../cdn.intergient.com/ramp_core.js"></script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VJBRK9986D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VJBRK9986D');
+</script></body>
+
+<!-- Mirrored from paint.toys/calligram/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:41:01 GMT -->
+</html>

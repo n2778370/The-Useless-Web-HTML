@@ -1,0 +1,7 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:52:32	853/853	---M-Z	404	error ('Not%20Found')	text/html	date:Fri,%2004%20Sep%202020%2018:23:04%20GMT	https://hooooooooo.com/robots.txt		(from )
+15:52:32	3450/3450	---M-Z	200	added ('OK')	text/html	date:Fri,%2004%20Sep%202020%2018:23:04%20GMT	https://hooooooooo.com/	C:/Meus%20Sites/HOOOOOOOOOOO/hooooooooo.com/index.html	(from )
+15:52:33	15872/15872	---M-Z	200	added ('OK')	audio/mpeg	date:Fri,%2004%20Sep%202020%2018:23:04%20GMT	https://hooooooooo.com/silence.mp3	C:/Meus%20Sites/HOOOOOOOOOOO/hooooooooo.com/silence.mp3	(from https://hooooooooo.com/)
+15:52:34	33292/33292	---M-Z	200	added ('OK')	text/javascript	date:Fri,%2004%20Sep%202020%2018:23:04%20GMT	https://hooooooooo.com/js/jquery.jplayer.min.js	C:/Meus%20Sites/HOOOOOOOOOOO/hooooooooo.com/js/jquery.jplayer.min.js	(from https://hooooooooo.com/)
+15:52:36	93065/93065	---M-Z	200	added ('OK')	application/javascript	etag:%22824beb891744db98ccbd3a456e59e0f7+gzip%22	https://platform.twitter.com/widgets.js	C:/Meus%20Sites/HOOOOOOOOOOO/platform.twitter.com/widgets.js	(from https://hooooooooo.com/)
+15:52:37	78601/78601	---M--	200	added ('OK')	text/javascript	date:Tue,%2003%20Mar%202020%2019:15:00%20GMT	http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js	C:/Meus%20Sites/HOOOOOOOOOOO/ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js	(from https://hooooooooo.com/)

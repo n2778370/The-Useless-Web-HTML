@@ -1,0 +1,1 @@
+.game-board{display:grid;gap:5px;width:min-content;padding:20px}.card{width:70px;height:70px}.inactive{opacity:.1;pointer-events:none}

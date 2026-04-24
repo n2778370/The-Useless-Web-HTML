@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<!-- Mirrored from clicking.toys/flip-grid/neat-nine/3-holes/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:42:23 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>Neat Nine - 3 Holes Flip Grid</title>
+    <meta
+      name="description"
+      content="Play flip grid in it&#39;s simplest form, three holes to victory!"
+    />
+
+    <script>
+      window.ramp = window.ramp || {};
+      window.ramp.que = window.ramp.que || [];
+    </script>
+    <script async src="../../../../cdn.intergient.com/1024872/74419/ramp_config.js"></script>
+    <script>
+        window._pwGA4PageviewId = ''.concat(Date.now());
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function () { 
+          dataLayer.push(arguments);
+        };
+        gtag('js', new Date());
+        gtag('config', 'G-MB72DJDGND', { 'send_page_view': false });
+        gtag(
+          'event',
+          'ramp_js',
+          {
+            'send_to': 'G-MB72DJDGND',
+            'pageview_id': window._pwGA4PageviewId
+          }
+        );
+    </script>
+    
+    
+    
+    <link rel="stylesheet" href="../../../css/index.min.css" />
+    <link rel="stylesheet" href="../../../css/flip-grid.min.css" />
+  </head>
+  <body data-size="3" class="game-body">
+    <div class="sidebar">
+      <div>
+        <h1><a href="https://clicking.toys/">CLICKING TOYS</a></h1>
+        <div class="game-details">
+          <p class="game-intro">Light up the darkness not once, not twice, but three times! With just three strategic moves, you must find the perfect sequence to illuminate all the lights. Don&#39;t be fooled by its simplicity; this puzzle requires sharp thinking and precise execution to conquer.</p>
+          <p class="win-directions">To win, turn every square orange by clicking the squares and alternating their colors!</p>
+        </div>
+        
+        
+          <div class="game-scores home-records">
+            <div class="score">
+              <span class="score-label">Your Best Score</span>
+              <span class="score-value" id="best-finish"></span>
+            </div>
+          </div>
+        
+
+        <div class="sidebar-ad">
+          
+          <div data-pw-desk="med_rect_atf" id="pwDeskMedRectAtf"></div>
+          <script type="text/javascript">
+            window.ramp.que.push(function () {
+                window.ramp.addTag("pwDeskMedRectAtf");
+            })
+          </script>
+        </div>
+
+      </div>
+      <div class="sidebar-footer"><a href="https://clicking.toys/">clicking.toys</a> © <a href="https://toms.toys/">toms.toys</a></div>
+    </div>
+
+    <div class="game-area ">      
+      
+      <div class="game-wrapper">
+
+        
+
+
+<div class="game-board" data-board-size="3">
+  
+    <div class="row">
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin00">
+            <span></span>
+          </div>
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin01">
+            <span></span>
+          </div>
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin02">
+            <span></span>
+          </div>
+      
+    </div>
+  
+    <div class="row">
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin10">
+            <span></span>
+          </div>
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin11">
+            <span></span>
+          </div>
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin12">
+            <span></span>
+          </div>
+      
+    </div>
+  
+    <div class="row">
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin20">
+            <span></span>
+          </div>
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin21">
+            <span></span>
+          </div>
+      
+          <div class="coin" style="width: 50px; height: 50px;" id="coin22">
+            <span></span>
+          </div>
+      
+    </div>
+  
+  <canvas id="game-table"></canvas>
+</div>
+
+        <div class="victory hidden" id="victory-modal">
+          <h3 class="victory-header">Nice Nice Nice!</h3>
+          <p id="win-normal">Three of Three!</p>
+          <p id="win-score">Your total clicks is <span class="points"></span><br  > Thats <span class="perfect-calc"></span> clicks from the perfect score of <span class="perfect-score"></span> </p>
+
+          <div class="victory-buttons">
+            <a id="win-new" class="button" >Again?</a>
+            
+              <a id="win-bigger" class="button" href="https://clicking.toys/flip-grid/sharp-sixteen/3-holes">Bigger?</a>
+            
+            
+              <a id="win-more" class="button" href="https://clicking.toys/flip-grid/neat-nine/9-holes">More Holes?</a>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="game-scores">
+        <div class="set">
+          
+            <div class="scoreboard">
+              <div class="scores-row" id="par">
+                <div class="scores-label">PAR</div>
+                  
+                  
+                  
+                    <div class="scores-item">
+                      
+                        2
+                      
+                    </div>
+                  
+                    <div class="scores-item">
+                      
+                        4
+                      
+                    </div>
+                  
+                    <div class="scores-item">
+                      
+                        3
+                      
+                    </div>
+                  
+              </div>
+              <div class="scores-row" id="you">
+                <div class="scores-label">YOU</div>
+                  
+                  
+                    <div class="scores-item"></div>
+                  
+                    <div class="scores-item"></div>
+                  
+                    <div class="scores-item"></div>
+                  
+              </div>
+            </div>
+          
+          
+          
+        </div>
+        <div class="set">
+          
+        </div>
+      </div>
+
+		</div>
+
+    <div class="right-ad">
+      
+      <div data-pw-desk="sky_atf" id="pwDeskSkyAtf"></div>
+      <script type="text/javascript">
+        window.ramp.que.push(function () {
+            window.ramp.addTag("pwDeskSkyAtf");
+        })
+      </script>
+    </div>
+
+    <script async src="../../../../cdn.intergient.com/ramp_core.js"></script>
+    <script>
+      const levelName = "neat-nine-3";
+      const practice =  null ;
+      let holePars = ["2","4","3"];
+    </script>
+
+    
+    
+
+    <script src="../../../js/scoring.min.js"></script>
+    <script src="../../../js/flip-grid.min.js"></script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CHKMYVLK3H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CHKMYVLK3H');
+</script></body>
+
+<!-- Mirrored from clicking.toys/flip-grid/neat-nine/3-holes/ by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 31 Aug 2025 18:42:25 GMT -->
+</html>

@@ -1,0 +1,6 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:37:23	438/438	---M--	200	added ('OK')	text/html	etag:%22737c5d2e1d3bcc23c53c77a6c9500a2d%22	https://elonjump.com/	C:/Meus%20Sites/Elon%20%20Jump/elonjump.com/index.html	(from )
+15:37:23	1492/1492	---MCZ	404	error ('Not%20Found')	text/html	date:Sun,%2031%20Aug%202025%2018:37:25%20GMT	https://elonjump.com/robots.txt		(from )
+15:37:23	15406/15406	---MCZ	200	added ('OK')	image/vnd.microsoft.icon	etag:W/%22b5a4056d88b71960819f15152d2d0d12%22	https://elonjump.com/favicon.ico	C:/Meus%20Sites/Elon%20%20Jump/elonjump.com/favicon.ico	(from https://elonjump.com/)
+15:37:24	1212057/1212057	---MCZ	200	added ('OK')	application/javascript	etag:W/%22d88fa023a997cd8bc7e9e9cf23d5d175%22	https://elonjump.com/assets/index-P3W8j0YX.js	C:/Meus%20Sites/Elon%20%20Jump/elonjump.com/assets/index-P3W8j0YX.js	(from https://elonjump.com/)
+15:37:24	8464/8464	---MCZ	200	added ('OK')	text/css	etag:W/%22deefc0406b8b6921e19c7ba6f56124a7%22	https://elonjump.com/assets/index-DF5Kpkuz.css	C:/Meus%20Sites/Elon%20%20Jump/elonjump.com/assets/index-DF5Kpkuz.css	(from https://elonjump.com/)
